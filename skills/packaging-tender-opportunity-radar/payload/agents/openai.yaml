@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "包装招投标采购机会雷达"
+display_name_en: "Packaging Tender Opportunity Radar"
+short_description: "查询包装材料、包装制品与容器、包装机械设备、包装设计印刷及包装服务的招投标采购机会，覆盖瓦楞纸箱、纸盒、塑料包装、金属与玻璃容器、复合包装、环保可降解与循环包装及自动包装机，按包装品类、采购标的、应用场景与绿色循环属性分层整理。"
+description: "查询包装招投标采购机会，覆盖各类包装材料、包装制品与容器、包装机械设备、包装设计印刷标识及包装服务采购——瓦楞纸箱、纸盒、塑料包装、金属与玻璃容器、复合包装、环保可降解与循环包装，以及自动包装机、灌装封口设备、捆扎裹包设备与包装印刷；按包装品类、采购标的（材料/制品/设备/服务）、应用场景（食品/医药/电商/工业）与绿色循环属性分层，依据原文整理规格材质、数量、技术参数、资质许可、供货安装、采购阶段、金额口径与原文证据；默认全国近30个自然日第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $packaging-tender-opportunity-radar 查询与整理包装招投标采购机会；默认全国近30个自然日第1页，可按地区、包装品类、采购标的、应用场景和排除条件调整，缺密钥时停止接口调用并给出开通指引。"
+examples_zh:
+  - "查全国近30天食品医药与电商行业瓦楞纸箱、纸盒及塑料包装材料采购招标，先看第1页。"
+  - "查包装机械设备采购项目，按包装品类、采购标的与应用场景分层，梳理规格材质与技术参数。"
+  - "分析近6个月包装材料与自动包装机中标线索，说明包装品类、金额口径与主要采购单位。"
+examples_en:
+  - "Find nationwide corrugated carton, paper box and plastic packaging material tenders in food, pharmaceutical and e-commerce industries from the past 30 days, starting with page one."
+  - "Find packaging machinery purchase projects by packaging category, procurement object and application scenario, with specifications, materials and technical parameters."
+  - "Analyze six months of packaging material and automatic packaging machine awards by packaging category, amount basis and key buyers."
+interface:
+  display_name: "包装招投标采购机会雷达"
+  short_description: "查询包装材料、包装制品与容器、包装机械设备、包装设计印刷及包装服务的招投标采购机会，覆盖瓦楞纸箱、纸盒、塑料包装、金属与玻璃容器、复合包装、环保可降解与循环包装及自动包装机，按包装品类、采购标的、应用场景与绿色循环属性分层整理。"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $packaging-tender-opportunity-radar 查询包装招投标采购机会，并按包装品类、采购标的、应用场景与绿色循环属性分层整理。"
